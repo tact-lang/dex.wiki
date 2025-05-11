@@ -1,9 +1,9 @@
-| Name      | Status    | Liquidity Type |
-|-----------|-----------|----------------|
-| Dedust.io | Mainnet   | v2            |
-| Ston.fi v1| Mainnet   | v2            |
-| Ston.fi v2| Mainnet   | v2            |
-| Tonco     | Mainnet   | v3            |
-| Bidask    | Testnet   | v3            |
-| PixelSwap | Unreleased| v3            |
-| Titan     | Unreleased| v3            |
+| Name      | Status    | AMM Type |
+|-----------|-----------|-----------------------|
+| Dedust.io | Mainnet   | Usual AMM             |
+| Ston.fi v1| Mainnet   | Usual AMM             |
+| Ston.fi v2| Mainnet   | Usual AMM             |
+| Tonco     | Mainnet   | Concentrated Liquidity|
+| Bidask    | Testnet   | Concentrated Liquidity|
+| PixelSwap | Unreleased| Concentrated Liquidity|
+| Titan     | Unreleased| Concentrated Liquidity|
